@@ -1,0 +1,7 @@
+# What pub.dev never receives. pub reads this file instead of .gitignore here, so its entries are repeated.
+.dart_tool/
+.packages
+build/
+pubspec.lock
+# Tests run in the source repository only.
+test/
